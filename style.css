@@ -1,0 +1,144 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f4f4f9;
+    margin: 0;
+    padding: 0;
+}
+
+section {
+    padding: 30px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2980b9;
+    transform: scale(1.05);
+}
+
+#quizHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#options {
+    display: grid;
+    gap: 15px;
+    margin: 20px auto;
+    max-width: 400px;
+}
+
+.option-btn {
+    background: #ecf0f1;
+    color: black;
+    padding: 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.option-btn:hover {
+    background: #bdc3c7;
+}
+
+.correct {
+    background: #2ecc71 !important;
+    color: white;
+}
+
+.wrong {
+    background: #e74c3c !important;
+    color: white;
+}
+
+.quiz-nav {
+    margin-top: 20px;
+}
+
+#leaderboard {
+    list-style: none;
+    padding: 0;
+}
+
+#leaderboard li {
+    padding: 10px;
+    background: #ddd;
+    margin: 5px;
+    border-radius: 6px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+button,
+.link-btn {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    background: #0077cc;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+button:hover,
+.link-btn:hover {
+    background: #005fa3;
+    transform: scale(1.05);
+}
+
+#timer {
+    font-size: 18px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.correct {
+    color: green;
+    font-weight: bold;
+}
+
+.wrong {
+    color: red;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    button,
+    .link-btn {
+        width: 100%;
+    }
+}
